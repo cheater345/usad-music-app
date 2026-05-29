@@ -1,0 +1,6 @@
+{
+  "name": "USAD",
+  "description": "A minimalist, ad-free music streaming and download player alternative to Spotify, featuring high-quality audio and smart AI DJ discoveries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
